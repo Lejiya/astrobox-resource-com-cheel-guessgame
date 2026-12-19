@@ -1,0 +1,45 @@
+{
+  "item": {
+    "id": "com.cheel.guessgame",
+    "restype": "quick_app",
+    "name": "猜数字",
+    "description": "这是一款猜数字小游戏\n分为三种模式\n\n经典猜数｜循序渐进，锁定答案\n默认从 1–100 中随机生成目标数字，根据“大了”或“小了”的提示不断缩小范围，以更少次数猜中答案。支持自定义数字范围，并自动记录最少猜测次数。\n\n密码本｜四位密码，逻辑破译\n在四个位置上输入不重复的数字，每次提交后获得“全对”和“位置错”的数量反馈，逐步还原正确密码。默认拥有 10 次机会，可自定义最大尝试次数及时间限制。\n\n倒计时挑战｜限时推理，分秒必争\n默认限时 30 秒，需在倒计时结束前猜中目标数字。支持自定义数字范围和时间限制；最高记录以获胜时的剩余秒数计算，剩余时间越多，成绩越好。",
+    "preview": [
+      "media/device-1797684786056.png",
+      "media/device-1797684836395.png",
+      "media/device-1797684822938.png"
+    ],
+    "icon": "media/软件图标.png",
+    "cover": "media/12f789c6b74037c555e88c5b951a0a3f.webp",
+    "author": [
+      {
+        "name": "bandbbs_656157",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.cheel.guessgame.release.1.0.1.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.cheel.guessgame.release.1.0.1.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.cheel.guessgame.release.1.0.1.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.cheel.guessgame.release.1.0.1.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
